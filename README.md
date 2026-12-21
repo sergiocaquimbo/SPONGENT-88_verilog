@@ -65,8 +65,8 @@ spongent_top
 | `spongent_addcounter.v` | Incorporación de constantes mediante XOR | ✅ Verificado |
 | `spongent_round.v` | Integración funcional de una ronda | ✅ Verificado |
 | `spongent_state_register.v` | Almacenamiento del estado interno | ✅ Verificado |
-| `spongent_datapath.v` | Procesamiento serial de 4 bits | ⏳ Pendiente |
-| `spongent_permutation.v` | Ejecución de 45 rondas | ⏳ Pendiente |
+| `spongent_datapath.v` | Procesamiento serial de 4 bits | ✅ Verificado |
+| `spongent_permutation.v` | Ejecución de 45 rondas | ✅ Verificado |
 | `spongent_padding.v` | Acondicionamiento del mensaje | ⏳ Pendiente |
 | `spongent_absorbing.v` | Absorción de bloques de 8 bits | ⏳ Pendiente |
 | `spongent_squeezing.v` | Extracción del hash de 88 bits | ⏳ Pendiente |
