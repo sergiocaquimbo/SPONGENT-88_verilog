@@ -62,7 +62,7 @@ spongent_top
 | `spongent_sbox.v` | Sustitución no lineal de 4 bits | ✅ Verificado |
 | `spongent_lfsr.v` | Generación de constantes de ronda | ✅ Verificado |
 | `spongent_player.v` | Permutación de 88 bits | ✅ Verificado |
-| `spongent_addcounter.v` | Incorporación de constantes mediante XOR | ⏳ Pendiente |
+| `spongent_addcounter.v` | Incorporación de constantes mediante XOR | ✅ Verificado |
 | `spongent_round.v` | Integración funcional de una ronda | ⏳ Pendiente |
 | `spongent_state_register.v` | Almacenamiento del estado interno | ⏳ Pendiente |
 | `spongent_datapath.v` | Procesamiento serial de 4 bits | ⏳ Pendiente |
