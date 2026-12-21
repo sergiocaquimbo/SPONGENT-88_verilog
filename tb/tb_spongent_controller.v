@@ -2,6 +2,8 @@
 
 module tb_spongent_controller;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     reg clk;
     reg rst;
     reg start;
@@ -79,12 +81,12 @@ module tb_spongent_controller;
     );
 
     // ----------------------------------
-    // Clock generation: 100 MHz
+    // Clock generation: 100 kHz
     // ----------------------------------
 
     initial clk = 0;
 
-    always #5 clk = ~clk;
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // ----------------------------------
     // Simplified permutation model
@@ -567,7 +569,7 @@ module tb_spongent_controller;
 
     initial begin
 
-        #5000;
+        #(500 * CLK_PERIOD_NS);
 
         $display("FAIL: Simulation timeout");
         $finish;

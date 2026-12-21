@@ -2,6 +2,8 @@
 
 module tb_spongent_lfsr;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     // Testbench Signals
     reg clk;
     reg rst;
@@ -25,7 +27,7 @@ module tb_spongent_lfsr;
 
     // Clock
     initial clk = 0;
-    always #5 clk = ~clk;
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // Expected LFSR Values
     initial begin

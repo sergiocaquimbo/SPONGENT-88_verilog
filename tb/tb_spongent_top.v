@@ -2,6 +2,8 @@
 
 module tb_spongent_top;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     reg clk;
     reg rst;
     reg start;
@@ -63,12 +65,12 @@ module tb_spongent_top;
     );
 
     // ----------------------------------
-    // Clock generation: 100 MHz
+    // Clock generation: 100 kHz
     // ----------------------------------
 
     initial clk = 0;
 
-    always #5 clk = ~clk;
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // ----------------------------------
     // Internal operation monitor
@@ -515,7 +517,7 @@ module tb_spongent_top;
 
     initial begin
 
-        #1300000;
+        #(130000 * CLK_PERIOD_NS);
 
         $display("FAIL: Simulation timeout");
 

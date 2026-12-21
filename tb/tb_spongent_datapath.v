@@ -2,6 +2,8 @@
 
 module tb_spongent_datapath;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     reg clk;
     reg rst;
     reg load_state;
@@ -46,12 +48,12 @@ module tb_spongent_datapath;
     );
 
     // ----------------------------------
-    // Clock generation: 100 MHz
+    // Clock generation: 100 kHz
     // ----------------------------------
 
     initial clk = 0;
 
-    always #5 clk = ~clk;
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // ----------------------------------
     // Round verification task

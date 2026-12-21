@@ -2,6 +2,8 @@
 
 module tb_spongent_power;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     reg clk = 0;
     reg rst;
     reg start;
@@ -48,8 +50,8 @@ module tb_spongent_power;
         .done(done)
     );
 
-    // Clock: 100 MHz
-    always #5 clk = ~clk;
+    // Clock: 100 kHz
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // Start a new message
     task begin_message;
@@ -260,7 +262,7 @@ module tb_spongent_power;
     // Simulation timeout
     initial begin
 
-        #1300000;
+        #(130000 * CLK_PERIOD_NS);
 
         $display("FAIL: Simulation timeout");
 

@@ -24,7 +24,7 @@ open_project [lindex $projects 0]
 set_property top tb_spongent_lfsr [get_filesets sim_1]
 
 # Configurar tiempo de simulacion
-set_property xsim.simulate.runtime 600ns [get_filesets sim_1]
+set_property xsim.simulate.runtime 600000ns [get_filesets sim_1]
 
 # Ejecutar simulacion
 launch_simulation -mode behavioral

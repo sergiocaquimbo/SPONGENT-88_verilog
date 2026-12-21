@@ -2,6 +2,8 @@
 
 module tb_spongent_state_register;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     reg clk;
     reg rst;
     reg load;
@@ -32,12 +34,12 @@ module tb_spongent_state_register;
     );
 
     // ----------------------------------
-    // Clock generation: 100 MHz
+    // Clock generation: 100 kHz
     // ----------------------------------
 
     initial clk = 0;
 
-    always #5 clk = ~clk;
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // ----------------------------------
     // Verification task

@@ -2,6 +2,8 @@
 
 module tb_spongent_permutation;
 
+    parameter integer CLK_PERIOD_NS = 10000;
+
     reg clk;
     reg rst;
     reg start;
@@ -61,12 +63,12 @@ module tb_spongent_permutation;
     assign actual_nibble = dut.nibble_counter;
 
     // ----------------------------------
-    // Clock generation: 100 MHz
+    // Clock generation: 100 kHz
     // ----------------------------------
 
     initial clk = 0;
 
-    always #5 clk = ~clk;
+    always #(CLK_PERIOD_NS / 2) clk = ~clk;
 
     // ----------------------------------
     // Permutation verification task
