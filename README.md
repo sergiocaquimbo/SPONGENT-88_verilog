@@ -70,7 +70,7 @@ spongent_top
 | `spongent_padding.v` | Acondicionamiento del mensaje | ✅ Verificado |
 | `spongent_absorbing.v` | Absorción de bloques de 8 bits | ✅ Verificado |
 | `spongent_squeezing.v` | Extracción del hash de 88 bits | ✅ Verificado |
-| `spongent_controller.v` | Máquina de estados y control de ciclos | ⏳ Pendiente |
+| `spongent_controller.v` | Máquina de estados y control de ciclos | ✅ Verificado |
 | `spongent_top.v` | Integración del sistema completo | ⏳ Pendiente |
 
 Los contadores de rondas y nibbles podrán implementarse dentro del controlador, sin necesidad de crear módulos independientes.
