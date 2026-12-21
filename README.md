@@ -64,7 +64,7 @@ spongent_top
 | `spongent_player.v` | Permutación de 88 bits | ✅ Verificado |
 | `spongent_addcounter.v` | Incorporación de constantes mediante XOR | ✅ Verificado |
 | `spongent_round.v` | Integración funcional de una ronda | ✅ Verificado |
-| `spongent_state_register.v` | Almacenamiento del estado interno | ⏳ Pendiente |
+| `spongent_state_register.v` | Almacenamiento del estado interno | ✅ Verificado |
 | `spongent_datapath.v` | Procesamiento serial de 4 bits | ⏳ Pendiente |
 | `spongent_permutation.v` | Ejecución de 45 rondas | ⏳ Pendiente |
 | `spongent_padding.v` | Acondicionamiento del mensaje | ⏳ Pendiente |
